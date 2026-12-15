@@ -6,8 +6,6 @@
 
 - **NOX B2B (Indústria e Atacado)**: Focado em espelhar a estrutura de representantes externos no digital. Inclui tabelas de preço por cliente, políticas de desconto progressivo, gestão de grade/conjuntos, múltiplos estoques/filiais com login único e faturamento direto via regras fiscais do ERP.
 - **NOX Store (Varejo B2C)**: Focado em performance e conversão. Oferece layout 100% customizável, ferramentas de fidelização, combos promocionais e checkout transparente nativo (Nitro Pay).
-- **NOX E-Shop (Shopping Atacadista)**: Portal unificado para redes de lojas ou distribuidores. Permite pedidos agrupados em carrinho único de múltiplos lojistas e split automático de pagamentos.
-- **NOX inDrop (Dropshipping)**: Solução para faturamento direto ao cliente final utilizando o estoque da indústria, com fluxo logístico automatizado e comissionamento de parceiros.
 
 ## Detalhes de Integração e Tecnologia
 

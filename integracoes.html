@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Integrações | NOX Commerce</title>
+    <meta name="description" content="Ecossistema de integrações NOX: pagamentos, entregas, ERPs, marketplaces e ferramentas de conversão conectados à sua operação.">
+    <meta name="keywords" content="E-commerce B2B, Plataforma B2C, Loja Virtual, Integração ERP Real-time, Marketplace Hub, E-commerce para Indústria, NOX Store">
+    <meta name="author" content="Nox Commerce">
+    <meta name="robots" content="index, follow">
+
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    
+    <!-- Classic Favicon -->
+    <link id="favicon" rel="shortcut icon" href="favicon.png" type="image/png">
+    
+    <!-- PWA - Web App Configuration -->
+    <meta name="theme-color" content="#4c1d95" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#2a0845" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Nox Commerce">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="NOX Commerce | Transforme vendas complexas em resultados reais">
+    <meta property="og:description" content="Soluções personalizadas que conectam empresas ao digital. Conheça as plataformas NOX B2B e NOX Store (loja virtual B2C).">
+    <meta property="og:url" content="https://noxcommerce.com.br/integracoes.html">
+    <meta property="og:image" content="./logo_nox_commerce.png">
+    <meta property="og:site_name" content="Nox Commerce">
+    <meta property="og:locale" content="pt_BR">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NOX Commerce">
+    <meta name="twitter:description" content="Transforme vendas complexas em resultados reais">
+    <meta name="twitter:image" content="./logo_nox_commerce.png">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://noxcommerce.com.br/integracoes.html">
+    
+    <!-- Preconnect e DNS Prefetch para CDNs -->
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+
+    <!-- Critical CSS inline -->
+    <style>
+        /* Critical path CSS */
+        :root {
+            color-scheme: light dark;
+            --primary: #4c1d95;
+            --secondary: #be185d;
+        }
+        
+        html { scroll-behavior: smooth; }
+        [x-cloak] { display: none !important; }
+        
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            line-height: 1.6;
+        }
+        
+        .glass-nav { backdrop-filter: blur(10px); background: rgba(255, 255, 255, 0.8); }
+        .gradient-nox { background: linear-gradient(135deg, #4c1d95 0%, #be185d 100%); }
+        
+        .page-enter { animation: fadeIn 0.4s ease-out; }
+        @keyframes fadeIn { 
+            from { opacity: 0; transform: translateY(10px); } 
+            to { opacity: 1; transform: translateY(0); } 
+        }
+        
+        /* Optimized loading state */
+        .skeleton { 
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+        @keyframes loading {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+        
+        /* Reduced motion support */
+        @media (prefers-reduced-motion: reduce) {
+            * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+        }
+        
+        /* Dark mode support */
+        @media (prefers-color-scheme: dark) {
+            :root { --bg: #0f172a; --text: #f1f5f9; }
+        }
+    </style>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        nox: {
+                            dark: '#111827',
+                            purple: '#4c1d95',
+                            pink: '#be185d',
+                            accent: '#0ea5e9',
+                            slate: '#475569'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+</head>
+<body x-data="{ mobileMenu: false, scrolled: false, whatsappUrl: 'https://api.whatsapp.com/send/?phone=5548988070607&text=Olá! Gostaria de falar com um especialista sobre a plataforma Nox Commerce.' }" @scroll.window="scrolled = (window.pageYOffset > 50)" class="bg-white text-gray-900 font-sans">
+
+    <!-- HEADER -->
+    <header :class="scrolled ? 'glass-nav shadow-lg py-3' : 'bg-transparent py-5'" class="fixed w-full top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <a href="./index.html" class="flex items-center">
+                <img src="./logo_nox_commerce.png" alt="NOX Commerce | Soluções personalizadas que conectam empresas ao digital. Conheça as plataformas NOX B2B e NOX Store." class="h-10 md:h-12 object-contain">
+            </a>
+
+            <!-- Menu Desktop -->
+            <nav class="hidden lg:flex items-center space-x-6 text-sm font-bold uppercase tracking-tight">
+                <a href="./loja-virtual.html" class="hover:text-nox-purple">Loja Virtual</a>
+                <a href="./b2b.html" class="hover:text-nox-purple">B2B</a>
+                <a href="./integracoes.html" class="hover:text-nox-purple text-nox-purple" aria-current="page">Integrações</a>
+                <a :href="whatsappUrl" target="_blank" class="bg-nox-dark text-white px-5 py-2 rounded-full hover:bg-nox-purple transition shadow-md">
+                    Fale com Especialista
+                </a>
+            </nav>
+
+            <button @click="mobileMenu = !mobileMenu" class="lg:hidden text-2xl" aria-label="Abrir ou fechar menu">
+                <i class="fa-solid" :class="mobileMenu ? 'fa-xmark' : 'fa-bars'"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div x-show="mobileMenu" x-cloak class="lg:hidden bg-white fixed inset-0 z-40 p-8 flex flex-col space-y-6 text-xl font-bold">
+            <div class="flex justify-between items-center mb-8">
+                <img src="./logo_nox_commerce.png" alt="NOX Commerce | Soluções personalizadas que conectam empresas ao digital. Conheça as plataformas NOX B2B e NOX Store." class="h-10">
+                <button @click="mobileMenu = false"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <a href="./index.html" @click="mobileMenu = false">Início</a>
+            <a href="./loja-virtual.html" @click="mobileMenu = false">Loja Virtual</a>
+            <a href="./b2b.html" @click="mobileMenu = false">B2B</a>
+            <a href="./integracoes.html" @click="mobileMenu = false">Integrações</a>
+            <a :href="whatsappUrl" target="_blank" class="bg-nox-purple text-white py-4 rounded-xl text-center">Falar com Especialista</a>
+        </div>
+    </header>
+
+    <main class="pt-20">
+                <!-- 5. Integrações, Marketplaces e Parceiros -->
+                <section id="integracoes" class="py-24 bg-gray-50">
+                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div class="text-center mb-16">
+                            <h2 class="text-3xl font-bold text-slate-900 mb-4">Ecossistema de Integrações</h2>
+                            <p class="text-slate-600 max-w-2xl mx-auto">Conecte sua operação às ferramentas que já utiliza. Apresentamos as integrações organizadas por categoria.</p>
+                        </div>
+
+                        <!-- Seção 1: Pagamentos -->
+                        <div class="mb-16">
+                            <h3 class="text-2xl font-bold text-slate-900 mb-6">Pagamentos</h3>
+                            <p class="text-slate-500 text-sm mb-4">Disponibilize alternativas de pagamento para estruturar a experiência de compra conforme as necessidades da loja.</p>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3" style="position: relative;">
+                                        <img loading="lazy" src="./assets/integracao/logo-pagamento-netcred.png" alt="Logotipo Netcred" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold text-nox-purple">Netcred</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-pagamento-pagarme.svg" alt="Logotipo Pagar.me" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold text-nox-pink">Pagar.me</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-pagamento-cielo.svg" alt="Logotipo Cielo" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold text-nox-purple">Cielo</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-pagamento-erede.svg" alt="Logotipo E-rede" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">E-rede</p>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-6">
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-pagamento-mercadopago.svg" alt="Logotipo Mercado Pago" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Mercado Pago</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-pagamento-pagbank.png" alt="Logotipo PagBank" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">PagBank</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-pagamento-vindi.svg" alt="Logotipo Vindi" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Vindi</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-pagamento-getnet.png" alt="Logotipo Getnet" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Getnet</p>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-6">
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-pagamento-infinitepay.svg" alt="Logotipo InfinitePay" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">InfinitePay</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-pagamento-woovi.png" alt="Logotipo Woovi" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Woovi</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-pagamento-appmax.webp" alt="Logotipo AppMax" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">AppMax</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-pagamento-stone.png" alt="Logotipo Stone" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Stone</p>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-6">
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-pagamento-asaas.svg" alt="Logotipo Asaas" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Asaas</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Seção 2: Entregas -->
+                        <div class="mb-16">
+                            <h3 class="text-2xl font-bold text-slate-900 mb-6">Entregas</h3>
+                            <p class="text-slate-500 text-sm mb-4">Oforte alternativas de entrega e configure a operação conforme produtos, regiões atendidas e estratégia comercial.</p>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3" style="position: relative;">
+                                        <img loading="lazy" src="./assets/integracao/logo-entrega-jet-express.svg" alt="Logotipo J&T" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold text-nox-purple">J&T</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-entrega-melhorenvio.webp" alt="Logotipo Melhor Envio" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Melhor Envio</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-entrega-frenet.svg" alt="Logotipo Frenet" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Frenet</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-entrega-correios.svg" alt="Logotipo Correios" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Correios</p>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-6">
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-entrega-jadlog.png" alt="Logotipo Jadlog" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Jadlog</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-entrega-braspress.png" alt="Logotipo Braspress" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Braspress</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-entrega-totalexpress.svg" alt="Logotipo Total Express" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Total Express</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-entrega-intelipost.svg" alt="Logotipo Intelipost" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Intelipost</p>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-6">
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-entrega-stone.png" alt="Logotipo Stone Entregas" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Stone Entregas</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-entrega-mandae.png" alt="Logotipo Mandaê" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Mandaê</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-10 h-10 rounded-lg mx-auto mb-3 bg-slate-950"><i class="fa-solid fa-truck-fast text-white text-lg"></i></div>
+                                    <p class="text-xs font-bold">Retirada</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-10 h-10 rounded-lg mx-auto mb-3 bg-slate-950"><i class="fa-solid fa-truck-fast text-white text-lg"></i></div>
+                                    <p class="text-xs font-bold">Combinado</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Seção 3: Integração ERPs -->
+                        <div class="mb-16">
+                            <h3 class="text-2xl font-bold text-slate-900 mb-6">Integração ERPs</h3>
+                            <p class="text-slate-500 text-sm mb-4">Integre sua loja virtual ao sistema de gestão para apoiar processos de cadastro, sincronização e administração da operação.</p>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-marconsoft.svg" alt="Logotipo Marconsoft" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Marconsoft</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-devmaster.png" alt="Logotipo Dev Master" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Dev Master</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-deltacon.png" alt="Logotipo Deltacon" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Deltacon</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-excia.png" alt="Logotipo Excia" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Excia</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-sisplan.png" alt="Logotipo Sisplan" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Sisplan</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-smartsis.png" alt="Logotipo Smart Sistemas" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Smart Sistemas</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-neosistemas.png" alt="Logotipo NEO Sistemas" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">NEO Sistemas</p>
+                                </div>
+
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-duapi.png" alt="Logotipo Duapi" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Duapi</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-tw.webp" alt="Logotipo TW Sistemas" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">TW Sistemas</p>
+                                </div>
+
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-ideall.png" alt="Logotipo Ideall" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Ideall</p>
+                                </div>
+
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-bling.svg" alt="Logotipo Bling" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Bling</p>
+                                </div>
+                                
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-tiny.svg" alt="Logotipo Tiny" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Tiny</p>
+                                </div>
+
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-zoom.png" alt="Logotipo Zoom Soft" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Zoom Soft</p>
+                                </div>
+
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-jueri.jpg" alt="Logotipo Jueri" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">Jueri</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-rjsistemas.jpg" alt="Logotipo RJ Sistemas" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">RJ Sistemas</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-erp-ibasi.png" alt="Logotipo iBasi" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold">iBasi</p>
+                                </div>
+                                
+                            </div>
+                        </div>
+
+                        <!-- Seção 4: Marketplaces -->
+                        <div class="mb-16">
+                            <h3 class="text-2xl font-bold text-slate-900 mb-6">Marketplaces</h3>
+                            <p class="text-slate-500 text-sm mb-4">Amplie os canais de venda e conecte sua operação a marketplaces relevantes.</p>
+                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-marketplace-mercadolivre.webp" alt="Logotipo iBasi" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold text-slate-700">Mercado Livre</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-marketplace-shopee.svg" alt="Logotipo iBasi" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold text-slate-700">Shopee</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-marketplace-amazon.webp" alt="Logotipo iBasi" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold text-slate-700">Amazon</p>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mt-6">
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-marketplace-magalu.webp" alt="Logotipo iBasi" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold text-slate-700">Magalu</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-marketplace-americanas.webp" alt="Logotipo iBasi" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold text-slate-700">Americanas</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg border border-slate-200 text-center">
+                                    <div class="w-14 h-14 mx-auto mb-3">
+                                        <img loading="lazy" src="./assets/integracao/logo-marketplace-kabum.webp" alt="Logotipo iBasi" class="w-full h-full object-contain transition-transform hover:scale-110">
+                                    </div>
+                                    <p class="text-xs font-bold text-slate-700">Kabum</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Seção 5: Conversão -->
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900 mb-6">Conversão</h3>
+                            <p class="text-slate-500 text-sm mb-4">Ferramentas para otimizar a jornada de compra e aumentar a conversão de visitantes em clientes.</p>
+                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition">
+                                    <div class="text-nox-purple mb-3"><i class="fa-solid fa-magic wand-stars text-2xl"></i></div>
+                                    <h4 class="font-bold text-slate-900 mb-2">Enriquecimento com IA</h4>
+                                    <p class="text-sm text-slate-500">Melhoria automatizada de informações de produtos</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition">
+                                    <div class="text-nox-purple mb-3"><i class="fa-solid fa-blog text-2xl"></i></div>
+                                    <h4 class="font-bold text-slate-900 mb-2">Blog nativo</h4>
+                                    <p class="text-sm text-slate-500"> Conteúdo para atrair e converter</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition">
+                                    <div class="text-nox-purple mb-3"><i class="fa-solid fa-chart-line text-2xl"></i></div>
+                                    <h4 class="font-bold text-slate-900 mb-2">Google Analytics 4</h4>
+                                    <p class="text-sm text-slate-500">Mensuração de desempenho</p>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mt-6">
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition">
+                                    <div class="text-nox-purple mb-3"><i class="fa-solid fa-trending-up text-2xl"></i></div>
+                                    <h4 class="font-bold text-slate-900 mb-2">Google Tag Manager</h4>
+                                    <p class="text-sm text-slate-500">Gestão de tags</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-nox-purple transition">
+                                    <div class="text-nox-purple mb-3"><i class="fa-solid fa-share-nodes text-2xl"></i></div>
+                                    <h4 class="font-bold text-slate-900 mb-2">Meta Business</h4>
+                                    <p class="text-sm text-slate-500">Segmentação e remarketing</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>   
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-100 py-20 border-t">
+        <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-3 gap-12">
+            <div>
+                <img loading="lazy" src="./logo_nox_commerce.png" alt="NOX Commerce | Soluções personalizadas que conectam empresas ao digital. Conheça as plataformas NOX B2B e NOX Store." class="h-10 mb-6 grayscale brightness-0">
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    A Nox commerce está no mercado há 10 anos e se destaca pela sua capacidade de inovação e resolutividade. Tecnologia escalável para crescer junto com seu negócio.
+                </p>
+                <div class="mt-8 flex gap-4 text-gray-400">
+                    <a href="https://www.instagram.com/nitroecom" class="hover:text-nox-purple" target="_blank"><i class="fa-brands fa-instagram text-xl"></i></a>
+                    <a href="#" class="hover:text-nox-purple"><i class="fa-brands fa-linkedin text-xl"></i></a>
+                    <a href="https://www.facebook.com/nitroecom" class="hover:text-nox-purple" target="_blank"><i class="fa-brands fa-facebook text-xl"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-black mb-6 uppercase tracking-tighter text-gray-400">Plataformas</h4>
+                <ul class="space-y-3 text-sm font-bold text-gray-600">
+                    <li><a href="./loja-virtual.html" class="hover:text-nox-purple">Loja Virtual</a></li>
+                    <li><a href="./b2b.html" class="hover:text-nox-purple">B2B</a></li>
+                    <li><a href="./integracoes.html" class="hover:text-nox-purple">Integrações</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-black mb-6 uppercase tracking-tighter text-gray-400">Suporte</h4>
+                <p class="text-sm text-gray-500 mb-6">Suporte técnico ilimitado e humanizado via WhatsApp e E-mail.</p>
+                <a :href="whatsappUrl" target="_blank" class="text-nox-purple font-black text-lg block mb-2 underline">+55 48 9 8807-0607</a>
+                <p class="text-xs text-gray-400 uppercase font-bold tracking-widest">Criciúma / Brasil</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-20 pt-8 border-t text-center text-[10px] text-gray-400 uppercase tracking-widest font-bold">
+            &copy; 2026 NOX Commerce. Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a :href="whatsappUrl" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-2xl hover:scale-110 transition-all z-50">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>

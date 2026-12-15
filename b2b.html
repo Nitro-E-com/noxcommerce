@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>NOX B2B para Indústria e Atacado | NOX Commerce</title>
+    <meta name="description" content="Plataforma B2B para indústria e atacado: tabelas de preço por cliente, venda restrita por CNPJ e regras fiscais do ERP no ambiente digital.">
+    <meta name="keywords" content="E-commerce B2B, Plataforma B2C, Loja Virtual, Integração ERP Real-time, Marketplace Hub, E-commerce para Indústria, NOX Store">
+    <meta name="author" content="Nox Commerce">
+    <meta name="robots" content="index, follow">
+
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    
+    <!-- Classic Favicon -->
+    <link id="favicon" rel="shortcut icon" href="favicon.png" type="image/png">
+    
+    <!-- PWA - Web App Configuration -->
+    <meta name="theme-color" content="#4c1d95" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#2a0845" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Nox Commerce">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="NOX Commerce | Transforme vendas complexas em resultados reais">
+    <meta property="og:description" content="Soluções personalizadas que conectam empresas ao digital. Conheça as plataformas NOX B2B e NOX Store (loja virtual B2C).">
+    <meta property="og:url" content="https://noxcommerce.com.br/b2b.html">
+    <meta property="og:image" content="./logo_nox_commerce.png">
+    <meta property="og:site_name" content="Nox Commerce">
+    <meta property="og:locale" content="pt_BR">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NOX Commerce">
+    <meta name="twitter:description" content="Transforme vendas complexas em resultados reais">
+    <meta name="twitter:image" content="./logo_nox_commerce.png">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://noxcommerce.com.br/b2b.html">
+    
+    <!-- Preconnect e DNS Prefetch para CDNs -->
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+
+    <!-- Critical CSS inline -->
+    <style>
+        /* Critical path CSS */
+        :root {
+            color-scheme: light dark;
+            --primary: #4c1d95;
+            --secondary: #be185d;
+        }
+        
+        html { scroll-behavior: smooth; }
+        [x-cloak] { display: none !important; }
+        
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            line-height: 1.6;
+        }
+        
+        .glass-nav { backdrop-filter: blur(10px); background: rgba(255, 255, 255, 0.8); }
+        .gradient-nox { background: linear-gradient(135deg, #4c1d95 0%, #be185d 100%); }
+        
+        .page-enter { animation: fadeIn 0.4s ease-out; }
+        @keyframes fadeIn { 
+            from { opacity: 0; transform: translateY(10px); } 
+            to { opacity: 1; transform: translateY(0); } 
+        }
+        
+        /* Optimized loading state */
+        .skeleton { 
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+        @keyframes loading {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+        
+        /* Reduced motion support */
+        @media (prefers-reduced-motion: reduce) {
+            * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+        }
+        
+        /* Dark mode support */
+        @media (prefers-color-scheme: dark) {
+            :root { --bg: #0f172a; --text: #f1f5f9; }
+        }
+    </style>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        nox: {
+                            dark: '#111827',
+                            purple: '#4c1d95',
+                            pink: '#be185d',
+                            accent: '#0ea5e9',
+                            slate: '#475569'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+</head>
+<body x-data="{ mobileMenu: false, scrolled: false, whatsappUrl: 'https://api.whatsapp.com/send/?phone=5548988070607&text=Olá! Gostaria de falar com um especialista sobre a plataforma Nox Commerce.' }" @scroll.window="scrolled = (window.pageYOffset > 50)" class="bg-white text-gray-900 font-sans">
+
+    <!-- HEADER -->
+    <header :class="scrolled ? 'glass-nav shadow-lg py-3' : 'bg-transparent py-5'" class="fixed w-full top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <a href="./index.html" class="flex items-center">
+                <img src="./logo_nox_commerce.png" alt="NOX Commerce | Soluções personalizadas que conectam empresas ao digital. Conheça as plataformas NOX B2B e NOX Store." class="h-10 md:h-12 object-contain">
+            </a>
+
+            <!-- Menu Desktop -->
+            <nav class="hidden lg:flex items-center space-x-6 text-sm font-bold uppercase tracking-tight">
+                <a href="./loja-virtual.html" class="hover:text-nox-purple">Loja Virtual</a>
+                <a href="./b2b.html" class="hover:text-nox-purple text-nox-purple" aria-current="page">B2B</a>
+                <a href="./integracoes.html" class="hover:text-nox-purple">Integrações</a>
+                <a :href="whatsappUrl" target="_blank" class="bg-nox-dark text-white px-5 py-2 rounded-full hover:bg-nox-purple transition shadow-md">
+                    Fale com Especialista
+                </a>
+            </nav>
+
+            <button @click="mobileMenu = !mobileMenu" class="lg:hidden text-2xl" aria-label="Abrir ou fechar menu">
+                <i class="fa-solid" :class="mobileMenu ? 'fa-xmark' : 'fa-bars'"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div x-show="mobileMenu" x-cloak class="lg:hidden bg-white fixed inset-0 z-40 p-8 flex flex-col space-y-6 text-xl font-bold">
+            <div class="flex justify-between items-center mb-8">
+                <img src="./logo_nox_commerce.png" alt="NOX Commerce | Soluções personalizadas que conectam empresas ao digital. Conheça as plataformas NOX B2B e NOX Store." class="h-10">
+                <button @click="mobileMenu = false"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <a href="./index.html" @click="mobileMenu = false">Início</a>
+            <a href="./loja-virtual.html" @click="mobileMenu = false">Loja Virtual</a>
+            <a href="./b2b.html" @click="mobileMenu = false">B2B</a>
+            <a href="./integracoes.html" @click="mobileMenu = false">Integrações</a>
+            <a :href="whatsappUrl" target="_blank" class="bg-nox-purple text-white py-4 rounded-xl text-center">Falar com Especialista</a>
+        </div>
+    </header>
+
+    <main class="pt-20">
+                <section class="bg-nox-dark text-white py-24">
+                    <div class="max-w-7xl mx-auto px-4">
+                        <div class="flex flex-col md:flex-row gap-12 items-center">
+                            <div class="md:w-1/2">
+                                <h1 class="text-5xl font-black mb-6">NOX B2B</h1>
+                                <p class="text-xl opacity-80 mb-8 font-light italic">"A plataforma que se adapta a sua operação. Você não precisa mudar sua estrutura para ter uma plataforma B2B."</p>
+                                <div class="bg-nox-purple p-6 rounded-2xl">
+                                    <h4 class="font-bold mb-4"><i class="fa-solid fa-list-check mr-2"></i>Recursos Exclusivos:</h4>
+                                    <ul class="space-y-3 text-sm">
+                                        <li>• Tabelas de Preço por Cliente</li>
+                                        <li>• Políticas de Desconto Progressivo</li>
+                                        <li>• Grade de Produtos e Conjuntos</li>
+                                        <li>• Pagamentos Condicionais</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="md:w-1/2">
+                                <div class="bg-gray-800 p-8 rounded-[40px] border border-gray-700 shadow-2xl">
+                                    <h3 class="text-2xl font-bold mb-6">Foco na Indústria</h3>
+                                    <p class="text-gray-400 mb-6 leading-relaxed">Desenvolvida para atender as particularidades do mercado B2B brasileiro, integrando força de vendas externa, representantes e clientes diretos em um portal unificado.</p>
+                                    <a :href="whatsappUrl" target="_blank" class="w-full bg-white text-nox-dark py-4 rounded-xl font-black text-center block hover:bg-nox-purple hover:text-white transition">Solicitar Orçamento B2B</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="py-20 max-w-7xl mx-auto px-4">
+                    <h2 class="text-3xl font-black mb-12">Diferenciais B2B</h2>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="p-8 bg-gray-50 rounded-3xl">
+                            <i class="fa-solid fa-rotate text-3xl text-nox-purple mb-4"></i>
+                            <h4 class="font-bold mb-2">Pedidos Recorrentes</h4>
+                            <p class="text-sm text-gray-500">Histórico completo para recompras rápidas em um clique.</p>
+                        </div>
+                        <div class="p-8 bg-gray-50 rounded-3xl">
+                            <i class="fa-solid fa-user-gear text-3xl text-nox-purple mb-4"></i>
+                            <h4 class="font-bold mb-2">Painel do Representante</h4>
+                            <p class="text-sm text-gray-500">Gestão de carteira, comissões e pedidos em tempo real.</p>
+                        </div>
+                        <div class="p-8 bg-gray-50 rounded-3xl">
+                            <i class="fa-solid fa-file-invoice-dollar text-3xl text-nox-purple mb-4"></i>
+                            <h4 class="font-bold mb-2">Regras Fiscais ERP</h4>
+                            <p class="text-sm text-gray-500">Cálculo de impostos e prazos direto do seu sistema central.</p>
+                        </div>
+                    </div>
+                </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-100 py-20 border-t">
+        <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-3 gap-12">
+            <div>
+                <img loading="lazy" src="./logo_nox_commerce.png" alt="NOX Commerce | Soluções personalizadas que conectam empresas ao digital. Conheça as plataformas NOX B2B e NOX Store." class="h-10 mb-6 grayscale brightness-0">
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    A Nox commerce está no mercado há 10 anos e se destaca pela sua capacidade de inovação e resolutividade. Tecnologia escalável para crescer junto com seu negócio.
+                </p>
+                <div class="mt-8 flex gap-4 text-gray-400">
+                    <a href="https://www.instagram.com/nitroecom" class="hover:text-nox-purple" target="_blank"><i class="fa-brands fa-instagram text-xl"></i></a>
+                    <a href="#" class="hover:text-nox-purple"><i class="fa-brands fa-linkedin text-xl"></i></a>
+                    <a href="https://www.facebook.com/nitroecom" class="hover:text-nox-purple" target="_blank"><i class="fa-brands fa-facebook text-xl"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-black mb-6 uppercase tracking-tighter text-gray-400">Plataformas</h4>
+                <ul class="space-y-3 text-sm font-bold text-gray-600">
+                    <li><a href="./loja-virtual.html" class="hover:text-nox-purple">Loja Virtual</a></li>
+                    <li><a href="./b2b.html" class="hover:text-nox-purple">B2B</a></li>
+                    <li><a href="./integracoes.html" class="hover:text-nox-purple">Integrações</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-black mb-6 uppercase tracking-tighter text-gray-400">Suporte</h4>
+                <p class="text-sm text-gray-500 mb-6">Suporte técnico ilimitado e humanizado via WhatsApp e E-mail.</p>
+                <a :href="whatsappUrl" target="_blank" class="text-nox-purple font-black text-lg block mb-2 underline">+55 48 9 8807-0607</a>
+                <p class="text-xs text-gray-400 uppercase font-bold tracking-widest">Criciúma / Brasil</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-20 pt-8 border-t text-center text-[10px] text-gray-400 uppercase tracking-widest font-bold">
+            &copy; 2026 NOX Commerce. Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a :href="whatsappUrl" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-2xl hover:scale-110 transition-all z-50">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
